@@ -1,3 +1,69 @@
-Welcome to the cs3892015team2 wiki!
+# MPG - My Pace Gym
+***
+## Team Members
+<table>
+  <tr>
+    <th>Picture</th>
+    <th>Name</th>
+    <th>Roles</th>
+    <th>Contact</th>
+  </tr>
 
-Team 2 - Ahmed, Aires de Sousa, Lima
+  <tr>
+    <td></td>
+    <td>Bruno Aires de Sousa</td>
+    <td></td>
+    <td><a href="mailto:bruno.aires9@gmail.com">Send Mail</a></td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>Juber Ahmed</td>
+    <td></td>
+    <td><a href="mailto:"juberahmed@svbllc.com">Send Mail</a></td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>Luiz Henrique Quevedo Lima</td>
+    <td></td>
+    <td><a href="mailto:luizhsda@gmail.com">Send Mail</a></td>
+  </tr>
+</table>
+
+
+***
+## Description
+
+***
+## Proposal
+
+***
+## Product Backlog
+
+***
+## Architecture & Design
+
+***
+## Content
+
+***
+## Scrums
+
+***
+## Demo & Retrospectives
+
+***
+## Testing
+
+***
+## Process description
+
+***
+## Communications
+
+***
+## Calendar
+
+***
+## Tools
