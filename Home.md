@@ -48,7 +48,7 @@
 ***
 ## Proposal
 
-
+<a href="https://github.com/paceuniversity/cs3892015team2/blob/master/Idea%20Proposal">Proposal</a>
 
 ***
 ## Product Backlog
