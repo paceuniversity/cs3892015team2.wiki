@@ -48,6 +48,8 @@
 ***
 ## Proposal
 
+[Click here](cs3892015team2/Idea Proposal)
+
 ***
 ## Product Backlog
 
