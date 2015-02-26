@@ -39,6 +39,9 @@
 </table>
 
 
+![Team 2](https://dl.dropboxusercontent.com/u/48998696/11004806_801057789972502_1338614607_n.jpg {width=40px height=400px})
+
+
 ***
 ## Description
 
