@@ -38,7 +38,7 @@
   </tr>
 </table>
 
-<img src="https://dl.dropboxusercontent.com/u/48998696/team2.jpg" height="368px">
+<img src="https://dl.dropboxusercontent.com/u/48998696/team2.jpg" width="487px">
 
 ***
 ## Description
