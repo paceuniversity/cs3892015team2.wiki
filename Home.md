@@ -32,7 +32,7 @@
 
 <tr>
     <td></td>
-    <td>Daniel</td>
+    <td>Daniel Sim</td>
     <td></td>
     <td><a href="mailto:foxhead128@gmail.com">Send Mail</a></td>
   </tr>
