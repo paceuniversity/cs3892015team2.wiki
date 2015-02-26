@@ -29,6 +29,13 @@
     <td></td>
     <td><a href="mailto:luizhsda@gmail.com">Send Mail</a></td>
   </tr>
+
+<tr>
+    <td></td>
+    <td>Daniel</td>
+    <td></td>
+    <td><a href="mailto:foxhead128@gmail.com">Send Mail</a></td>
+  </tr>
 </table>
 
 
