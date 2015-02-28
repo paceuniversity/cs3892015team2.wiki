@@ -10,28 +10,28 @@
   </tr>
 
   <tr>
-    <td></td>
+    <td><i>Red Shirt</i></td>
     <td>Bruno Aires de Sousa</td>
     <td></td>
     <td><a href="mailto:bruno.aires9@gmail.com">Send Mail</a></td>
   </tr>
 
   <tr>
-    <td></td>
+    <td><i>Blue Sweater</i></td>
     <td>Juber Ahmed</td>
     <td></td>
     <td><a href="mailto:"juberahmed@svbllc.com">Send Mail</a></td>
   </tr>
 
   <tr>
-    <td></td>
+    <td><i>Blue Shirt</i></td>
     <td>Luiz Henrique Quevedo Lima</td>
     <td></td>
     <td><a href="mailto:luizhsda@gmail.com">Send Mail</a></td>
   </tr>
 
 <tr>
-    <td></td>
+    <td><i>Dark Jacket</i></td>
     <td>Daniel Sim</td>
     <td></td>
     <td><a href="mailto:foxhead128@gmail.com">Send Mail</a></td>
