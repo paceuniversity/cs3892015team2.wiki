@@ -38,7 +38,7 @@
   </tr>
 </table>
 
-<img src="https://dl.dropboxusercontent.com/u/48998696/team2.jpg" width="487px">
+<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/master/team2.jpg" width="487px">
 
 ***
 #### Description
