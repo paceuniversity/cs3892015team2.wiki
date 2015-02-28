@@ -1,6 +1,6 @@
-# MPG - My Pace Gym
+## MPG - My Pace Gym
 ***
-## Team Members
+### Team Members
 <table>
   <tr>
     <th>Picture</th>
@@ -41,39 +41,39 @@
 <img src="https://dl.dropboxusercontent.com/u/48998696/team2.jpg" width="487px">
 
 ***
-## Description
+### Description
 
 ***
-## Proposal
+### Proposal
 
 <a href="https://github.com/paceuniversity/cs3892015team2/blob/master/Idea%20Proposal">Proposal</a>
 
 ***
-## Product Backlog
+### Product Backlog
 
 ***
-## Architecture & Design
+### Architecture & Design
 
 ***
-## Content
+### Content
 
 ***
-## Scrums
+### Scrums
 
 ***
-## Demo & Retrospectives
+### Demo & Retrospectives
 
 ***
-## Testing
+### Testing
 
 ***
-## Process description
+### Process description
 
 ***
-## Communications
+### Communications
 
 ***
-## Calendar
+### Calendar
 
 ***
-## Tools
+### Tools
