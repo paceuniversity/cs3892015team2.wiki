@@ -10,7 +10,7 @@
   </tr>
 
   <tr>
-    <td><i>Red Shirt</i></td>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/Bruno%20Aires.jpg"></td>
     <td>Bruno Aires de Sousa</td>
     <td></td>
     <td><a href="mailto:bruno.aires9@gmail.com">Send Mail</a></td>
