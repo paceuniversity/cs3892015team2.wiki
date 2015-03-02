@@ -24,7 +24,7 @@
   </tr>
 
   <tr>
-    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/Luiz%20Henrique.png" height="150dp"/></td>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/Luiz%20Henrique.png"/></td>
     <td>Luiz Henrique Quevedo Lima</td>
     <td></td>
     <td><a href="mailto:luizhsda@gmail.com">Send Mail</a></td>
