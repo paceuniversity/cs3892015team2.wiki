@@ -10,7 +10,7 @@
   </tr>
 
   <tr>
-    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/Bruno%20Aires.jpg"></td>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/2d7188908b1926a71e730a7753a8d1dd0c20eddb/Bruno%20Aires.jpg"></td>
     <td>Bruno Aires de Sousa</td>
     <td></td>
     <td><a href="mailto:bruno.aires9@gmail.com">Send Mail</a></td>
