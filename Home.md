@@ -41,7 +41,7 @@
 ***
 #### Proposal
 
-<a href="https://docs.google.com/document/d/1VNwctobhN8Qb5ubtW0Nj4WvtdAGk7hgdpt853E19fss/edit?usp=sharing">Click here</a>
+<a href="https://docs.google.com/document/d/1VNwctobhN8Qb5ubtW0Nj4WvtdAGk7hgdpt853E19fss/edit?usp=sharing" target="blank">Idea Proposal</a>
 
 ***
 #### Product Backlog
