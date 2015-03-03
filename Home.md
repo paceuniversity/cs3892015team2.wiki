@@ -4,37 +4,32 @@
 <table>
   <tr>
     <th>Picture</th>
-    <th>Name</th>
+    <th>Name and Email</th>
     <th>Roles</th>
-    <th>Contact</th>
   </tr>
 
   <tr>
     <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/2d7188908b1926a71e730a7753a8d1dd0c20eddb/Bruno%20Aires.jpg"></td>
-    <td>Bruno Aires de Sousa</td>
-    <td></td>
-    <td><a href="mailto:bruno.aires9@gmail.com">Send Mail</a></td>
+    <td>Bruno Aires de Sousa<br>bruno.aires9@gmail.com</td>
+    <td>TBD</td>
   </tr>
 
   <tr>
     <td><i>Blue Sweater</i></td>
-    <td>Juber Ahmed</td>
-    <td></td>
-    <td><a href="mailto:"juberahmed@svbllc.com">Send Mail</a></td>
+    <td>Juber Ahmed<br>juberahmed@svbllc.com</td>
+    <td>TBD</td>
   </tr>
 
   <tr>
     <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/Luiz%20Henrique.png"/></td>
-    <td>Luiz Henrique Quevedo Lima</td>
-    <td></td>
-    <td><a href="mailto:luizhsda@gmail.com">Send Mail</a></td>
+    <td>Luiz Henrique Quevedo Lima<br>luizhsda@gmail.com</td>
+    <td>TBD</td>
   </tr>
 
 <tr>
     <td><i>Dark Jacket</i></td>
-    <td>Daniel Sim</td>
-    <td></td>
-    <td><a href="mailto:foxhead128@gmail.com">Send Mail</a></td>
+    <td>Daniel Sim<br>foxhead128@gmail.com</td>
+    <td>TBD</td>
   </tr>
 </table>
 
@@ -46,7 +41,7 @@
 ***
 #### Proposal
 
-<a href="https://github.com/paceuniversity/cs3892015team2/blob/master/Idea%20Proposal">Proposal</a>
+<a href="https://github.com/paceuniversity/cs3892015team2/blob/master/Idea%20Proposal">Click here</a>
 
 ***
 #### Product Backlog
