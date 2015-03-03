@@ -21,7 +21,7 @@
   </tr>
 
   <tr>
-    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/Luiz%20Henrique.png"/></td>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Luiz%20Henrique.png"/></td>
     <td>Luiz Henrique Quevedo Lima<br>luizhsda@gmail.com</td>
     <td>TBD</td>
   </tr>
