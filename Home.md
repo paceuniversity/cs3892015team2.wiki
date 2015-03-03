@@ -76,4 +76,6 @@
 <ul>
   <li>Android Studio</li>
   <li>Github/Git</li>
+  <li>Astah - UML Editor</li>
+
 </ul> 
