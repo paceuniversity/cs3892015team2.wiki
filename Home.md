@@ -33,7 +33,7 @@
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/master/team2.jpg" width="487px">
+<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/master/work-images/team2.jpg" width="487px">
 
 ***
 #### Description
