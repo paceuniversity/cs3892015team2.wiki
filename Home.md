@@ -41,7 +41,7 @@
 ***
 #### Proposal
 
-<a href="https://github.com/paceuniversity/cs3892015team2/blob/master/Idea%20Proposal">Click here</a>
+<a href="https://docs.google.com/document/d/1VNwctobhN8Qb5ubtW0Nj4WvtdAGk7hgdpt853E19fss/edit?usp=sharing">Click here</a>
 
 ***
 #### Product Backlog
