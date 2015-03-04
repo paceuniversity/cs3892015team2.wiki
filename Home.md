@@ -1,6 +1,8 @@
-## MPG - My Pace Gym
+# MPG - My Pace Gym
+
 ***
-##### Team Members
+
+## Team Members
 <table>
   <tr>
     <th>Picture</th>
@@ -15,7 +17,7 @@
   </tr>
 
   <tr>
-    <td><i>Blue Sweater</i></td>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/juber.png"/></td>
     <td>Juber Ahmed<br>juberahmed@svbllc.com</td>
     <td>TBD</td>
   </tr>
@@ -27,51 +29,50 @@
   </tr>
 
 <tr>
-    <td><i>Dark Jacket</i></td>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/daniel.png"/></td>
     <td>Daniel Sim<br>foxhead128@gmail.com</td>
     <td>TBD</td>
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/master/work-images/team2.jpg" width="487px">
+***
+## Description
 
 ***
-#### Description
-
-***
-#### Proposal
+## Proposal
 
 <a href="https://docs.google.com/document/d/1VNwctobhN8Qb5ubtW0Nj4WvtdAGk7hgdpt853E19fss/edit?usp=sharing" target="blank">Idea Proposal</a>
 
 ***
-#### Product Backlog
+## Product Backlog
 
 ***
-#### Architecture & Design
+## Architecture & Design
 
 ***
-#### Content
+## Content
+[Brainstorm #1](https://github.com/paceuniversity/cs3892015team2/issues/1)
 
 ***
-#### Scrums
+##Scrums
 
 ***
-#### Demo & Retrospectives
+## Demo & Retrospectives
 
 ***
-#### Testing
+## Testing
 
 ***
-#### Process description
+## Process description
 
 ***
-#### Communications
+## Communications
 
 ***
-#### Calendar
+## Calendar
 
 ***
-#### Tools
+## Tools
 
 <ul>
   <li>Android Studio</li>
