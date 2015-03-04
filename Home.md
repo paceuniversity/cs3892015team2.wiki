@@ -38,6 +38,8 @@
 ***
 ## Description
 
+A specific guide for Pace students who go regularly to the gym, but don’t have a workout or/and don’t know how to build one. 
+
 ***
 ## Proposal
 
