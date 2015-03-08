@@ -80,5 +80,6 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
   <li>Android Studio</li>
   <li>Github/Git</li>
   <li>Astah - UML Editor</li>
-
+  <li>Google Docs/Sheets</li>
+  <li>Just in mind - Wireframe designer</li>
 </ul> 
