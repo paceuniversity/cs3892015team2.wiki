@@ -48,6 +48,8 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 ***
 ## Product Backlog
 
+<a href="https://docs.google.com/spreadsheet/ccc?key=0AgHHeS5OG0eZdE5sNHo4dEx1TXpUcWNJMHV3V0RsY0E&usp=sharing" target="blank">User Stories</a>
+
 ***
 ## Architecture & Design
 
