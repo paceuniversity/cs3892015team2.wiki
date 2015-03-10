@@ -50,6 +50,8 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 <a href="https://docs.google.com/spreadsheet/ccc?key=0AgHHeS5OG0eZdE5sNHo4dEx1TXpUcWNJMHV3V0RsY0E&usp=sharing" target="blank">User Stories</a>
 
+[Feedback by Team 1](https://docs.google.com/document/d/1jcUwYcUdzoi9KtO6yx5mEyrxdrh5jHUSuMJBS4qfAXs/edit?usp=sharing)
+
 ***
 ## Architecture & Design
 
