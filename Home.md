@@ -76,7 +76,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 ***
 ## Calendar
-Here is our [Calender](https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York)
+Here is our [calender](https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York)
 ***
 ## Tools
 
