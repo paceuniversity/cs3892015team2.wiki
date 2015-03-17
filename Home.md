@@ -17,7 +17,7 @@
   </tr>
 
   <tr>
-    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/juber.png"/></td>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/juber.jpg"/></td>
     <td>Juber Ahmed<br>juberahmed@svbllc.com</td>
     <td>Scrum Master</td>
   </tr>
