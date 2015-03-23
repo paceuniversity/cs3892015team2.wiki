@@ -31,7 +31,7 @@
 <tr>
     <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/daniel.png"/></td>
     <td>Daniel Sim<br>foxhead128@gmail.com</td>
-    <td>Project Manager</td>
+    <td>Developer</td>
   </tr>
 </table>
 
@@ -48,7 +48,9 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 ***
 ## Product Backlog
 
-<a href="https://docs.google.com/spreadsheet/ccc?key=0AgHHeS5OG0eZdE5sNHo4dEx1TXpUcWNJMHV3V0RsY0E&usp=sharing" target="blank">User Stories</a>
+<a href="https://docs.google.com/spreadsheet/ccc?key=0AgHHeS5OG0eZdE5sNHo4dEx1TXpUcWNJMHV3V0RsY0E&usp=sharing" target="blank">User Stories - Google Sheets</a>
+
+<a href="https://github.com/paceuniversity/cs3892015team2/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Story%22" target="blank">User Stories - Issues</a>
 
 [Feedback by Team 1](https://docs.google.com/document/d/1jcUwYcUdzoi9KtO6yx5mEyrxdrh5jHUSuMJBS4qfAXs/edit?usp=sharing)
 
@@ -73,17 +75,19 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 ***
 ## Communications
+The communications will be done by email.
+Weekly face-to-face meeting on Mondays and Fridays.
 
 ***
 ## Calendar
-Here is our [calender](https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York)
+Here is our [calendar](https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York)
 ***
 ## Tools
 
 <ul>
-  <li>Android Studio</li>
-  <li>Github/Git</li>
-  <li>Astah - UML Editor</li>
-  <li>Google Docs/Sheets</li>
-  <li>Just in mind - Wireframe designer</li>
+  <li><a href="http://developer.android.com/tools/studio/index.html">Android Studio</a></li>
+  <li><a href="https://github.com">Github/Git</a></li>
+  <li><a href="http://astah.net">Astah - UML Editor</a></li>
+  <li><a href="http://www.google.com/docs/about/">Google Docs/Sheets</a></li>
+  <li><a href="http://www.justinmind.com">Just in mind - Wireframe designer</a></li>
 </ul> 
