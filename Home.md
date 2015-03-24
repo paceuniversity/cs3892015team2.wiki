@@ -63,6 +63,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 ***
 ##Scrums
+[Sprint 1](https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing)
 
 ***
 ## Demo & Retrospectives
