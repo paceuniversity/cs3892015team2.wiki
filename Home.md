@@ -68,7 +68,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 ***
 ## Sprint
 [Sprint 1](https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing)
-
+[Sprint 1 Classwork](https://docs.google.com/document/d/1_AtO17NuDreQlGHvHh2IkfNO7-3AS5GG1EGWJCEQ7Tw/edit)
 ***
 ## Demo & Retrospectives
 
