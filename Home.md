@@ -52,7 +52,8 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 <a href="https://github.com/paceuniversity/cs3892015team2/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Story%22" target="blank">User Stories - Issues</a>
 
-[Feedback by Team 1](https://docs.google.com/document/d/1jcUwYcUdzoi9KtO6yx5mEyrxdrh5jHUSuMJBS4qfAXs/edit?usp=sharing)
+<a href="https://docs.google.com/document/d/1jcUwYcUdzoi9KtO6yx5mEyrxdrh5jHUSuMJBS4qfAXs/edit?usp=sharing" target="blank">Feedback by Team 1</a>
+
 
 ***
 ## Architecture & Design
@@ -62,7 +63,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 ***
 ## Content
-[Brainstorm #1](https://github.com/paceuniversity/cs3892015team2/issues/1)
+<a href="https://github.com/paceuniversity/cs3892015team2/issues/1" target="blank">Brainstorm #1</a>
 
 ***
 ##Scrums
@@ -70,9 +71,10 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 ***
 ## Sprint
-[Sprint 1](https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing)
+<a href="https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing" target="blank">Sprint 1</a>
 
-[Sprint 1 Goal](https://docs.google.com/document/d/1_AtO17NuDreQlGHvHh2IkfNO7-3AS5GG1EGWJCEQ7Tw/edit)
+<a href="https://docs.google.com/document/d/1_AtO17NuDreQlGHvHh2IkfNO7-3AS5GG1EGWJCEQ7Tw/edit" target="blank">Sprint 1 Goal</a>
+
 ***
 ## Demo & Retrospectives
 
@@ -89,14 +91,14 @@ Weekly face-to-face meeting on Mondays and Fridays.
 
 ***
 ## Calendar
-Here is our [calendar](https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York)
+Here is our <a href="https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York" target="blank">calendar</a> 
+
 ***
 ## Tools
-
 <ul>
-  <li><a href="http://developer.android.com/tools/studio/index.html">Android Studio</a></li>
-  <li><a href="https://github.com">Github/Git</a></li>
-  <li><a href="http://astah.net">Astah - UML Editor</a></li>
-  <li><a href="http://www.google.com/docs/about/">Google Docs/Sheets</a></li>
-  <li><a href="http://www.justinmind.com">Just in mind - Wireframe designer</a></li>
+  <li><a href="http://developer.android.com/tools/studio/index.html" target="blank">Android Studio</a></li>
+  <li><a href="https://github.com" target="blank">Github/Git</a></li>
+  <li><a href="http://astah.net" target="blank">Astah - UML Editor</a></li>
+  <li><a href="http://www.google.com/docs/about/" target="blank">Google Docs/Sheets</a></li>
+  <li><a href="http://www.justinmind.com" target="blank">Just in mind - Wireframe designer</a></li>
 </ul> 
