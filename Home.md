@@ -69,7 +69,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 ##Scrums
 <a href="https://docs.google.com/a/svbllc.com/document/d/1aKp6IzY6oUvdg-1FtoS6aInPhLvLRnWeDH4NSWFP2NE/edit?usp=sharing" target="blank">Overview 3/26</a>
 
-<a href="https://docs.google.com/document/d/1UzlCf9IORTC-wb-cej3v3AfIYiyG690ZwMqxCtvvRLw/edit?usp=sharing" target="blank" Meeting 3/31</a>
+<a href="https://docs.google.com/document/d/1UzlCf9IORTC-wb-cej3v3AfIYiyG690ZwMqxCtvvRLw/edit?usp=sharing" target="blank"> Meeting 3/31</a>
 
 ***
 ## Sprint
