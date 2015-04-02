@@ -89,8 +89,8 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 ***
 ## Demo & Retrospectives
-<h4>QuickFitness APK </h4><br/>
-<a href="https://github.com/paceuniversity/cs3892015team2/blob/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/QuickFitness.apk?raw=true" target="blank">Get APK</a> 
+<h4>QuickFitness APK </h4>
+<a href="https://github.com/paceuniversity/cs3892015team2/blob/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/QuickFitness.apk?raw=true" target="blank">Get APK</a><br/>
 <table>
  <tr>
   <td>
