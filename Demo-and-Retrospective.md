@@ -53,6 +53,6 @@
 
 <h4>Status of the evolution of the Product Backlog</h4>
 <h4>Burndown chart for the sprint </h4>
-<a href="https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing" target="blank">Burndown chart</a>
+<a href="https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing" target="_blank">Burndown chart</a>
 <h4>Statistics from GitHub </h4>
-<a href="https://github.com/paceuniversity/cs3892015team2/graphs/contributors" target="blank">Click here</a>
+<a href="https://github.com/paceuniversity/cs3892015team2/graphs/contributors" target="_blank">Click here</a>
