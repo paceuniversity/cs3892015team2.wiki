@@ -89,7 +89,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 ***
 ## Demo & Retrospectives
-<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective">Click here</a>
+<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective" target="blank">Click here</a>
 ## Testing
 
 ***
