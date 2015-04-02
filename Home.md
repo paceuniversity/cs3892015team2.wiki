@@ -64,7 +64,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/ui_design1.jpg"/>
 
 ### Database design
-<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/master/work-images/database_design.jpg" width="75%"/>
+<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/master/work-images/database_design.jpg" width="85%"/>
 
 ***
 ## Content
@@ -91,27 +91,28 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 ## Demo & Retrospectives
 <h4>QuickFitness APK </h4>
 <a href="https://github.com/paceuniversity/cs3892015team2/blob/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/QuickFitness.apk?raw=true" target="blank">Get APK</a><br/>
+
 <table>
  <tr>
   <td>
    <h4>#1 Home Screen</h4>
    <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot5.png"/>
- </td>
- <td>
-<h4>#2 Exercise's List</h4>
-<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot2.png"/>
- </td>
- </tr >
- <tr>
- <td>
-<h4>#3 Exercise's List by Category</h4>
-<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot4.png"/>
- </td>
- <td>
-<h4>#4 Exercise's Details</h4>
- <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot1.png"/>
- </td>
- </tr>
+  </td>
+  <td>
+    <h4>#2 Exercise's List</h4>
+    <img   src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot2.png"/>
+  </td>
+  </tr>
+  <tr>
+  <td>
+    <h4>#3 Exercise's List by Category</h4>
+  <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot4.png"/>
+  </td>
+  <td>
+   <h4>#4 Exercise's Details</h4>
+   <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot1.png"/>
+  </td>
+  </tr>
 </table>
 
 ## Testing
