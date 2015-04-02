@@ -1,4 +1,4 @@
-# MPG - My Pace Gym
+# QuickFitness
 
 ***
 
