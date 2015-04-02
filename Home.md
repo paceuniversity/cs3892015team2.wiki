@@ -122,6 +122,30 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
   </tr>
 </table>
 
+<h3>Sprint Retrospective</h3>
+<h4>Sprint goal</h4>
+<p>Try to implement most of the app's main features such as show exercises to the user, and allow the user to create his own workout.</p>
+<h4>Number of stories planned versus implemented</h4>
+<p>We have picked 6 user stories to implement and we could finish 5 of them and half tasks of the last user story.
+<h4>Planned versus actual velocity</h4>
+<p>We had to run a little against the clock because at the very beginning of the project we had to deal with training process such as learning Android Programming and Android Studio.</p>
+<h4>Sprint retrospective written summary </h4>
+<p>The first sprint was very productive and a good introduction to how to work with Agile methodologies. We have had some issues which are normal on every sort of project. Spring 1 will help us to plan our next tasks estimation better.</p>
+<ul>	
+<li><h4>What should the team start doing? </h4>
+<p>We meet two times a week, plus the class days.. -- </p>
+</li>
+<li><h4>What should the team stop doing?</h4>
+<p>--</p>
+</li>
+<li><h4>What should the team continue doing?
+	(in terms of process, communications …)</h4></li>
+</ul>
+
+<h4>Status of the evolution of the Product Backlog</h4>
+<h4>Burndown chart for the sprint </h4>
+<a href="https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing">Burndown chart</a>
+<h4>Statistics from GitHub </h4>
 ## Testing
 
 ***
