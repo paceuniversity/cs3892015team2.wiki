@@ -146,6 +146,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 <h4>Burndown chart for the sprint </h4>
 <a href="https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing">Burndown chart</a>
 <h4>Statistics from GitHub </h4>
+<a href="https://github.com/paceuniversity/cs3892015team2/graphs/contributors">Click here</a>
 ## Testing
 
 ***
