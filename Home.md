@@ -58,6 +58,9 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 ***
 ## Architecture & Design
 
+### UI Design
+<img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/master/work-images/database_design.jpg" width=60%/>
+
 ### Database design
 <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/master/work-images/database_design.jpg" width=60%/>
 
