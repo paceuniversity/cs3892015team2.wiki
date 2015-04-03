@@ -33,22 +33,24 @@
 
 <h3>Sprint Retrospective</h3>
 <h4>Sprint goal</h4>
-<p>Try to implement most of the app's main features such as show exercises to the user, and allow the user to create his own workout.</p>
+<p>The sprint goal was to implement a list of exercises the Athlete is able to choose from.</p>
 <h4>Number of stories planned versus implemented</h4>
-<p>We have picked 6 user stories to implement and we could finish 5 of them and half tasks of the last user story.
+<p>We have picked 6 user stories to implement and we was only able to finish 5 of them.
 <h4>Planned versus actual velocity</h4>
 <p>We had to run a little against the clock because at the very beginning of the project we had to deal with training process such as learning Android Programming and Android Studio.</p>
 <h4>Sprint retrospective written summary </h4>
 <p>The first sprint was very productive and a good introduction to how to work with Agile methodologies. We have had some issues which are normal on every sort of project. Spring 1 will help us to plan our next tasks estimation better.</p>
 <ul>	
 <li><h4>What should the team start doing? </h4>
-<p>We meet two times a week, plus the class days.. -- </p>
+<p>The team should all spend a little more time learning android and contributing to the app development.</p>
 </li>
 <li><h4>What should the team stop doing?</h4>
-<p>--</p>
+<p></p>
 </li>
 <li><h4>What should the team continue doing?
-	(in terms of process, communications …)</h4></li>
+	(in terms of process, communications …)</h4>
+<p>The team should continue on meeting twice a week which helps each other understand the apps progress. We do not want the app progress to slow down.</p>
+    </li>
 </ul>
 
 <h4>Status of the evolution of the Product Backlog</h4>
