@@ -43,7 +43,7 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 ***
 ## Product Backlog
 
-<a href="https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing" target="blank">User Stories - Google Sheets</a>
+<a href="https://docs.google.com/spreadsheets/d/1fOu784xCRVpU--SGuJu4X332nEqqfZDCOG4GJLbFYOM/edit?usp=sharing" target="blank">User Stories - Google Sheets</a>
 
 <a href="https://github.com/paceuniversity/cs3892015team2/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Story%22" target="blank">User Stories - Issues</a>
 
