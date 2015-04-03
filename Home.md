@@ -84,9 +84,15 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 
 ***
 ## Demo & Retrospectives
-<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective" target="blank">Click here</a>
 
-<a href="https://drive.google.com/file/d/0Bz7ZLLjacDWTWWNMMUtGSW9iUzg/view?usp=sharing" target="blank">Demo 1</a>
+<a href="https://drive.google.com/file/d/0Bz7ZLLjacDWTWWNMMUtGSW9iUzg/view?usp=sharing" target="blank">Demo Video of Sprint 1</a>
+
+<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective" target="blank">Retrospective of Sprint 1</a>
+
+
+
+
+***
 ## Testing
 
 
