@@ -28,11 +28,6 @@
     <td>Developer</td>
   </tr>
 
-<tr>
-    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/daniel.png"/></td>
-    <td>Daniel Sim<br>foxhead128@gmail.com</td>
-    <td>Developer</td>
-  </tr>
 </table>
 
 ***
@@ -90,7 +85,11 @@ A specific guide for Pace students who go regularly to the gym, but don’t have
 ***
 ## Demo & Retrospectives
 <a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective" target="blank">Click here</a>
+
+<a href="https://drive.google.com/file/d/0Bz7ZLLjacDWTWWNMMUtGSW9iUzg/view?usp=sharing" target="blank">Demo 1</a>
 ## Testing
+
+
 
 ***
 ## Process description
