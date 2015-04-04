@@ -33,7 +33,7 @@
 ***
 ## Description
 
-A specific guide for Pace students who go regularly to the gym, but don’t have a workout or/and don’t know how to build one. 
+A general mobile application for those that go to the gym and want to get the most out of their workout. A specific guide is created tailored to how to effectively perform the workout and how long. 
 
 ***
 ## Proposal
