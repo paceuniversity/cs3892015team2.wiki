@@ -1,8 +1,7 @@
 <h3>Demo</h3>
 <h4>Summary</h4>
-<p>The app's main content is being developed on the two first sprints. Our overall progress is good, taking into account that we only missed two tasks from one user story on the first sprint, but we certainly can improve and plan our next sprint better. </p>
+<p>The team main goal for sprint one was to implement a list of exercises that the athlete is able to choose from. The team was able to achieve that goal. Moving forward, QuickFitness main content is planned to be developed during sprint one and sprint two.</p>
 
-<p>For our next sprint (sprint 2), we are focusing on keep developing the features we did not implement on the first sprint. Also, we are tried to plan better the second sprint, picking less user stories to implement and try to avoid unexpected issues.</p>
 
 <h4>Video Demo of QuickFitness</h4><a href="https://drive.google.com/file/d/0Bz7ZLLjacDWTWWNMMUtGSW9iUzg/view?usp=sharing" target="blank">Watch QuickFitness Demo Here</a><br/>
 
