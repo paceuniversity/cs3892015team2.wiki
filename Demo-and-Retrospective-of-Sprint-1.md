@@ -35,11 +35,11 @@
 <br/>
 <h3>Retrospective of Sprint 1</h3>
 <h4>Sprint goal</h4>
-<p>The sprint goal was to implement a list of exercises that relate to one of the four goals: lose weight, improve endurance, increase strength and improve cardio.</p>
+<p>The sprint goal was to implement a list of exercises that relate to a goal that the athlete is able to choose from: losing weight, improving endurance, increasing strength and improving cardio.</p>
 <h4>Number of stories planned versus implemented</h4>
-<p>We planned to implement 6 user stories but was only able to implement 5 of the 6 user stories.
+<p>The team planned to implement 6 user stories. The team was able to only implement 5 of the 6 user stories.
 <h4>Planned versus actual velocity</h4>
-<p>We had to run a little against the clock because at the very beginning of the project we had to deal with training process such as learning Android Programming and Android Studio.</p>
+<p>Time was short, team was not able to implement on of the user stories</p>
 <h4>Sprint retrospective written summary </h4>
 <p>The first sprint was very productive and a good introduction to how to work with Agile methodologies. We have had some issues which are normal on every sort of project. Spring 1 will help us to plan our next tasks estimation better.</p>
 <ul>	
