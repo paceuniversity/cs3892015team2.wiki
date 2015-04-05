@@ -80,7 +80,7 @@ A general mobile application for those that go to the gym and want to get the mo
 ## Demo & Retrospectives
 
 
-<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective" target="blank">Demo and Retrospective of Sprint 1</a>
+<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective-of-Sprint-1" target="blank">Demo and Retrospective of Sprint 1</a>
 
 
 
