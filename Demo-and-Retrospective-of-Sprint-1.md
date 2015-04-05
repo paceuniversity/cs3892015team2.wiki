@@ -13,21 +13,21 @@
  <tr>
   <td>
    <h4>#1 Home Screen</h4>
-   <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot5.png"/>
+   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot5.png"/>
   </td>
   <td>
     <h4>#2 Exercise's List</h4>
-    <img   src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot2.png"/>
+    <img   src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot2.png"/>
   </td>
   </tr>
   <tr>
   <td>
     <h4>#3 Exercise's List by Category</h4>
-  <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot4.png"/>
+  <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot4.png"/>
   </td>
   <td>
    <h4>#4 Exercise's Details</h4>
-   <img src="https://raw.githubusercontent.com/paceuniversity/cs3892015team2/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/Screenshot1.png"/>
+   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot1.png"/>
   </td>
   </tr>
 </table>
