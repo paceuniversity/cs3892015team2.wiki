@@ -35,7 +35,7 @@
 <h4>Sprint goal</h4>
 <p>The sprint goal was to implement a list of exercises the Athlete is able to choose from.</p>
 <h4>Number of stories planned versus implemented</h4>
-<p>We have picked 6 user stories to implement and we was only able to finish 5 of them.
+<p>We have planned to implement 6 user stories but was only able to implement 5 of the 6 user stories.
 <h4>Planned versus actual velocity</h4>
 <p>We had to run a little against the clock because at the very beginning of the project we had to deal with training process such as learning Android Programming and Android Studio.</p>
 <h4>Sprint retrospective written summary </h4>
