@@ -4,7 +4,7 @@
 
 <p>For our next sprint (sprint 2), we are focusing on keep developing the features we did not implement on the first sprint. Also, we are tried to plan better the second sprint, picking less user stories to implement and try to avoid unexpected issues.</p>
 
-<h4>Video Demo of the App</h4><a href="https://drive.google.com/file/d/0Bz7ZLLjacDWTWWNMMUtGSW9iUzg/view?usp=sharing" target="blank">Watch Demo</a><br/>
+<h4>Video Demo of QuickFitness</h4><a href="https://drive.google.com/file/d/0Bz7ZLLjacDWTWWNMMUtGSW9iUzg/view?usp=sharing" target="blank">Watch QuickFitness Demo Here</a><br/>
 
 <h4>QuickFitness APK </h4>
 <a href="https://github.com/paceuniversity/cs3892015team2/blob/2b0d2d7a7f3f4a75da6d1c11869be3781385a679/work-images/QuickFitness.apk?raw=true" target="blank">Get APK</a><br/>
