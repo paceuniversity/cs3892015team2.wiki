@@ -1,4 +1,4 @@
-<h4> Summary </h4>
+<h4>Demo of Sprint 1</h4>
 
 <p>The app's main content is being developed on the two first sprints. Our overall progress is good, taking into account that we only missed two tasks from one user story on the first sprint, but we certainly can improve and plan our next sprint better. </p>
 
@@ -34,7 +34,7 @@
 <br/>
 <br/>
 <br/>
-<h3>Sprint Retrospective</h3>
+<h3>Retrospective of Sprint 1</h3>
 <h4>Sprint goal</h4>
 <p>The sprint goal was to implement a list of exercises the Athlete is able to choose from.</p>
 <h4>Number of stories planned versus implemented</h4>
