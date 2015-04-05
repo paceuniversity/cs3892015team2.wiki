@@ -79,9 +79,8 @@ A general mobile application for those that go to the gym and want to get the mo
 ***
 ## Demo & Retrospectives
 
-<a href="https://drive.google.com/file/d/0Bz7ZLLjacDWTWWNMMUtGSW9iUzg/view?usp=sharing" target="blank">Demo Video of Sprint 1</a>
 
-<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective" target="blank">Retrospective of Sprint 1</a>
+<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective" target="blank">Demo and Retrospective of Sprint 1</a>
 
 
 
