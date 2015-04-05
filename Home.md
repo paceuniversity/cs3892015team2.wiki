@@ -33,7 +33,7 @@
 ***
 ## Description
 
-A general mobile application for those that go to the gym and want to get the most out of their workout. A specific guide is created and tailored to how to effectively perform the workout and how long. 
+A mobile application for those that go to the gym but want to get the most out of their workout. A specific guide is created and tailored to effectively performing an workout to achieve the maximum output of that exercise. 
 
 ***
 ## Proposal
