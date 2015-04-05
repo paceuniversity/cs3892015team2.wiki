@@ -31,7 +31,9 @@
   </td>
   </tr>
 </table>
-
+<br/>
+<br/>
+<br/>
 <h3>Sprint Retrospective</h3>
 <h4>Sprint goal</h4>
 <p>The sprint goal was to implement a list of exercises the Athlete is able to choose from.</p>
