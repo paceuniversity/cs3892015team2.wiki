@@ -36,7 +36,7 @@
 <br/>
 <h3>Retrospective of Sprint 1</h3>
 <h4>Sprint goal</h4>
-<p>The sprint goal was to implement a list of exercises the Athlete is able to choose from.</p>
+<p>The sprint goal was to implement a list of exercises that relate to one of the four goals: lose weight, improve endurance, increase strength and improve cardio.</p>
 <h4>Number of stories planned versus implemented</h4>
 <p>We planned to implement 6 user stories but was only able to implement 5 of the 6 user stories.
 <h4>Planned versus actual velocity</h4>
