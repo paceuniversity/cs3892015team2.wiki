@@ -12,21 +12,21 @@
 <table>
  <tr>
   <td>
-   <h4>#1 Home Screen</h4>
+   <h5>#1 Home Screen</h5>
    <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot5.png"/>
   </td>
   <td>
-    <h4>#2 Exercise's List</h4>
+    <h5>#2 Exercise's List</h5>
     <img   src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot2.png"/>
   </td>
   </tr>
   <tr>
   <td>
-    <h4>#3 Exercise's List by Category</h4>
+    <h5>#3 Exercise's List by Category</h5>
   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot4.png"/>
   </td>
   <td>
-   <h4>#4 Exercise's Details</h4>
+   <h5>#4 Exercise's Details</h5>
    <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot1.png"/>
   </td>
   </tr>
