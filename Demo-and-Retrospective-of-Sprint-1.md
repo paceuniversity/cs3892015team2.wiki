@@ -16,7 +16,7 @@
    <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot5.png"/>
   </td>
   <td>
-    <h5>#2 Exercise's List</h5>
+    <h5>#2 List of Exercises</h5>
     <img   src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot2.png"/>
   </td>
   </tr>
@@ -26,7 +26,7 @@
   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot4.png"/>
   </td>
   <td>
-   <h5>#4 Exercise's Details</h5>
+   <h5>#4 Information related to Exercise</h5>
    <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot1.png"/>
   </td>
   </tr>
