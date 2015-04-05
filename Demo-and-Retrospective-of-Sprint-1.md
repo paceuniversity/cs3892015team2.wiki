@@ -22,7 +22,7 @@
   </tr>
   <tr>
   <td>
-    <h5>#3 Exercise's List by Category</h5>
+    <h5>#3 Filter Exercise</h5>
   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Screenshot4.png"/>
   </td>
   <td>
