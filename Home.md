@@ -33,7 +33,8 @@
 ***
 ## Description
 
-A mobile application for those that go to the gym but want to get the most out of their workout. A specific guide is created and tailored to effectively performing an workout to achieve the maximum output of that exercise. 
+QuickFitness app helps you to exercise daily. The app contains the  most common exercises everyone can do.
+Doing the workout will make you feel stronger, healthier, improve energy and control weight. Exercise benefits every part of the body. You don't need any previous gym experience to do the workouts, this app will display to you an easy-to-understand tutorial for each exercise.
 
 ***
 ## Proposal
