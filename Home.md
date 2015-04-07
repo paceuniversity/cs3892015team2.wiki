@@ -95,6 +95,8 @@ Doing the workout will make you feel stronger, healthier, improve energy and con
 ***
 ## Process description
 
+<a href="https://docs.google.com/document/d/1tTAPBL68L5sN4LcuoROo2NSiW6Aff-SG3AWbQK3vB38/edit?usp=sharing" target="blank">Reflection on the software engineering process</a>
+
 ***
 ## Communications
 The communications will be done by email.
