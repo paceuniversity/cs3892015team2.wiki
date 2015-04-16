@@ -69,6 +69,8 @@ Doing the workout will make you feel stronger, healthier, improve energy and con
 <a href="https://docs.google.com/a/svbllc.com/document/d/12hYzZ51vverhCc-njlzV76ToBscDpd20JoNrO36TvlM/edit" target="blank"> Meeting 4/7</a>
 
 <a href="https://docs.google.com/document/d/1evrbiCtRxWy_WRqcnR6MSfm-lBF0ZsA0k_2vDhWoyOk/edit?usp=sharing" target="blank"> Meeting 4/14</a>
+
+<a href="https://docs.google.com/document/d/15bWFHkiZz-_3ddCMucZcH2nKBBRSmTdLMvijAlVhJDI/edit?usp=sharing" target="blank"> Meeting 4/16</a>
 ***
 ## Sprint
 <a href="https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing" target="blank">Sprint 1</a>
