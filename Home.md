@@ -11,7 +11,7 @@
   </tr>
 
   <tr>
-    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/2d7188908b1926a71e730a7753a8d1dd0c20eddb/Bruno%20Aires.jpg"></td>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/Bruno%20Aires.jpg"></td>
     <td>Bruno Aires de Sousa<br>bruno.aires9@gmail.com</td>
     <td>Project Owner</td>
   </tr>
