@@ -88,7 +88,7 @@ Doing the workout will make you feel stronger, healthier, improve energy and con
 
 <a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective-of-Sprint-1" target="blank">Demo and Retrospective of Sprint 1</a>
 
-
+<a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective-of-Sprint-2" target="blank">Demo and Retrospective of Sprint 2</a>
 
 
 ***
