@@ -32,3 +32,8 @@ The team main goal for sprint two was to implement the profile and the dashboard
   </td>
   </tr>
 </table>
+
+<br>
+<br>
+
+<h3><a href="https://docs.google.com/document/d/100oRnlXLMuYO61ZcXwSgumUnKVayBIwDWg6-UkvgRUc/edit?usp=sharing">Retrospective 2</h3>
