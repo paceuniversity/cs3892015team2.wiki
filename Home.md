@@ -30,7 +30,7 @@
 
 <tr>
     <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/daniel.png"/></td>
-    <td>Daniel<br></td>
+    <td>Daniel<br>foxhead128@gmail.com</td>
     <td>Developer</td>
   </tr>
 
