@@ -1,6 +1,7 @@
 <h3>Demo</h3>
 <h4>Summary</h4>
 <p>
+The team main goal for sprint two was to implement the profile and the dashboard. The team was able to achieve that goal. Moving forward, QuickFitness main content is planned to be developed during sprint one and sprint two.
 </p>
 
 
