@@ -118,5 +118,5 @@ Here is our <a href="https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5
   <li><a href="http://astah.net" target="blank">Astah - UML Editor</a></li>
   <li><a href="http://www.google.com/docs/about/" target="blank">Google Docs/Sheets</a></li>
   <li><a href="http://www.justinmind.com" target="blank">Just in mind - Wireframe designer</a></li>
-  <li><a href="https://docs.google.com/previewtemplate?id=0AnQMyM9XJ0EidHlxcThVZC1LaVZlbS0yV081eWRna3c&" target="blank">Scrum Burn down chart template></a>
+  <li><a href="https://docs.google.com/previewtemplate?id=0AnQMyM9XJ0EidHlxcThVZC1LaVZlbS0yV081eWRna3c&" target="blank">Scrum Burn down chart template</a>
 </ul> 
