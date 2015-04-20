@@ -28,6 +28,13 @@
     <td>Developer</td>
   </tr>
 
+<tr>
+    <td><img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/daniel.png"/></td>
+    <td>Daniel<br></td>
+    <td>Developer</td>
+  </tr>
+
+
 </table>
 
 ***
