@@ -25,7 +25,7 @@ The team main goal for sprint two was to implement the profile and the dashboard
 
  <tr>
    <td>
-     <h5>#3 DashBoard</5>
+     <h5>#3 DashBoard  </5>
     <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/dashboardwithoutanactiveworkout.png"/>
  </td>
    <td>
