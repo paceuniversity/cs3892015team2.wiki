@@ -5,7 +5,7 @@ The team main goal for sprint two was to implement the profile and the dashboard
 </p>
 
 
-<h4>Video Demo of QuickFitness</h4><a href="" target="blank">Watch QuickFitness Demo Here</a><br/>
+<h4>Video Demo of QuickFitness</h4><a href="https://drive.google.com/file/d/0BxXpCwAP5MSOcHRqdXpkWFlkMDA/view?usp=sharing" target="blank">Watch QuickFitness Demo Here</a><br/>
 
 <h4>QuickFitness APK </h4>
 <a href="" target="blank">Get APK</a><br/>
