@@ -13,23 +13,34 @@ The team main goal for sprint two was to implement the profile and the dashboard
 <table>
  <tr>
   <td>
-   <h5>#1 Home Screen</h5>
-   <img src=""/>
+   <h5>#1 Login</h5>
+   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/login.png"/>
   </td>
   <td>
-    <h5>#2 List of Exercises</h5>
-    <img   src=""/>
+    <h5>#2 Sign Up</h5>
+    <img   src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/signup.png"/>
   </td>
-  </tr>
+     <h5>#3 DashBoard</5>
+    <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/dashboardwithoutanactiveworkout.png"/>
+  </td>
+</tr>
   <tr>
+   <td>
+    <h5>#3 Options</h5>
+  <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/features.png"/>
   <td>
-    <h5>#3 Filter Exercise</h5>
-  <img src=""/>
+   <h5>#4 Create Workout Set</h5>
+   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/createworkoutset.png"/>
   </td>
-  <td>
-   <h5>#4 Information related to Exercise</h5>
-   <img src=""/>
+<td>
+   <h5>#5 Workout Set</h5>
+   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/workoutset.png"/>
   </td>
+<td>
+   <h5>#6 DashBoard with active workout set</h5>
+   <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/workoutaddedtodashboard.png"/>
+  </td>
+
   </tr>
 </table>
 
