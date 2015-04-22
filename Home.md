@@ -91,6 +91,8 @@ Doing the workout will make you feel stronger, healthier, improve energy and con
 
 <a href="https://docs.google.com/spreadsheet/ccc?key=0Aj7ZLLjacDWTdDVqMVZ2Q3ZfMXhXTDdVMURJMS0tclE&usp=sharing"target="blank">Sprint 3</a>
 
+<a href="https://docs.google.com/document/d/18T0l_dQAP3WT1SLnX-t3Ctf-BNUHxyuIjTr3Vd4YEtk/edit?usp=sharing"target="blank">Sprint 3 Goal</a>
+
 ***
 ## Demo & Retrospectives
 
