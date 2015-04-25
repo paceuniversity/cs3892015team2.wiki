@@ -92,6 +92,7 @@ Doing the workout will make you feel stronger, healthier, improve energy and con
 ***
 ### Testing
 
+Used <a href="http://www.gsmarena.com/lg_g3-6294.php" target="blank">LG G3</a>, Android version 5.0 to test functionality. 
 
 
 ***
