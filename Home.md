@@ -38,18 +38,18 @@
 </table>
 
 ***
-## Description
+### Description
 
 QuickFitness app helps you to exercise daily. The app contains the  most common exercises everyone can do.
 Doing the workout will make you feel stronger, healthier, improve energy and control weight. Exercise benefits every part of the body. You don't need any previous gym experience to do the workouts, this app will display to you an easy-to-understand tutorial for each exercise.
 
 ***
-## Proposal
+### Proposal
 
 <a href="https://docs.google.com/document/d/1VNwctobhN8Qb5ubtW0Nj4WvtdAGk7hgdpt853E19fss/edit?usp=sharing" target="blank">Idea Proposal</a>
 
 ***
-## Product Backlog
+### Product Backlog
 
 <a href="https://docs.google.com/spreadsheets/d/1fOu784xCRVpU--SGuJu4X332nEqqfZDCOG4GJLbFYOM/edit?usp=sharing" target="blank">User Stories - Google Sheets</a>
 
@@ -59,21 +59,21 @@ Doing the workout will make you feel stronger, healthier, improve energy and con
 
 
 ***
-## Architecture & Design
+### Architecture & Design
 
 <a href="https://github.com/paceuniversity/cs3892015team2/wiki/UI-and-Database-Design" target="blank">All information regarding design</a>
 
 ***
-## Content
+### Content
 <a href="https://github.com/paceuniversity/cs3892015team2/issues/1" target="blank">Brainstorm #1</a>
 
 ***
-##Scrums
+### Scrums
 <a href="https://github.com/paceuniversity/cs3892015team2/wiki/Scrums" target="blank">Scrum Overview</a>
 
 
 ***
-## Sprint Burndown
+### Sprint Burndown
 <a href="https://docs.google.com/spreadsheets/d/1XOyzTZqJ4urEiT0NOV_WQigRtQuXcvlLi-LLu0EKGIk/edit?usp=sharing" target="blank">Sprint 1</a>
 
 <a href="https://docs.google.com/spreadsheets/d/1zSU4nEQj-ey7GYWwUQeJ2EAdvR3SFIvCjDugLBMQ6Q8/edit?usp=sharing" target="blank">Sprint 2</a>
@@ -81,7 +81,7 @@ Doing the workout will make you feel stronger, healthier, improve energy and con
 <a href="https://docs.google.com/spreadsheet/ccc?key=0Aj7ZLLjacDWTdDVqMVZ2Q3ZfMXhXTDdVMURJMS0tclE&usp=sharing"target="blank">Sprint 3</a>
 
 ***
-## Demo & Retrospectives
+### Demo & Retrospectives
 
 
 <a href="https://github.com/paceuniversity/cs3892015team2/wiki/Demo-and-Retrospective-of-Sprint-1" target="blank">Demo and Retrospective of Sprint 1</a>
@@ -90,26 +90,26 @@ Doing the workout will make you feel stronger, healthier, improve energy and con
 
 
 ***
-## Testing
+### Testing
 
 
 
 ***
-## Process description
+### Process description
 
 <a href="https://docs.google.com/document/d/1tTAPBL68L5sN4LcuoROo2NSiW6Aff-SG3AWbQK3vB38/edit?usp=sharing" target="blank">Reflection on the software engineering process</a>
 
 ***
-## Communications
+### Communications
 The communications will be done by email.
 Weekly face-to-face meeting on Mondays and Fridays.
 
 ***
-## Calendar
+### Calendar
 Here is our <a href="https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York" target="blank">calendar</a> 
 
 ***
-## Tools
+### Tools
 <ul>
   <li><a href="http://developer.android.com/tools/studio/index.html" target="blank">Android Studio</a></li>
   <li><a href="https://github.com" target="blank">Github/Git</a></li>
