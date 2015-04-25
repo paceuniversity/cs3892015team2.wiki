@@ -31,9 +31,13 @@ The main goal for sprint two was to implement the profile and the dashboard. The
        <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/workoutaddedtodashboard.png"/></td>
   </tr>
 
-  <tr>#7 DashBoard with active workout set</h5>
-     <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/workoutaddedtodashboard.png"/></tr>
+  <tr>
+     <td>#7 DashBoard with active workout set</h5>
+     <img src="https://github.com/paceuniversity/cs3892015team2/blob/master/work-images/workoutaddedtodashboard.png"/>
+   </td>
+  </tr>
 </table>
+
 
 <br>
 <br>
