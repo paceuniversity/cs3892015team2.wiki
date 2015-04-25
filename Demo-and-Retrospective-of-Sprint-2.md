@@ -1,7 +1,6 @@
 
 <h3><a href="https://docs.google.com/document/d/100oRnlXLMuYO61ZcXwSgumUnKVayBIwDWg6-UkvgRUc/edit?usp=sharing">Retrospective 2</h3>
 
-<br>
 
 <h3>Demo</h3>
 <h4>Summary</h4>
