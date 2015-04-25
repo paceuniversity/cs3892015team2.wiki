@@ -1,8 +1,8 @@
-# QuickFitness
+## QuickFitness
 
 ***
 
-## Team Members
+### Team Members
 <table>
   <tr>
     <th>Picture</th>
