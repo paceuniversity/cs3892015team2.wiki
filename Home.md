@@ -107,7 +107,7 @@ Weekly face-to-face meeting on Mondays and Fridays.
 
 ***
 ### Calendar
-Here is our <a href="https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York" target="blank">calendar</a> 
+Here is our <a href="https://www.google.com/calendar/embed?src=0ka5mupgakui4enl5ce5mmj5n4%40group.calendar.google.com&ctz=America/New_York" target="blank">calendar</a>. 
 
 ***
 ### Tools
