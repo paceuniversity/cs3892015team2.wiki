@@ -2,7 +2,7 @@
 <h3><a href="https://docs.google.com/document/d/100oRnlXLMuYO61ZcXwSgumUnKVayBIwDWg6-UkvgRUc/edit?usp=sharing">Retrospective 2</h3>
 
 
-<h3>Demo</h3>
+<h3>Demo 2</h3>
 <h4>Summary</h4>
 <p>
 The main goal for sprint two was to implement the profile and the dashboard. The team was able to achieve that goal.
