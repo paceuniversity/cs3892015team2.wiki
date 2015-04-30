@@ -16,5 +16,5 @@
 
 <a href="https://docs.google.com/document/d/1k2AuOEE0TmChhkspMADIKu_EYlsB0_rGRbO7se4zJGI/edit?usp=docslist_api" target="blank">Scrum Meeting 4/27</a>
 
-<a href="https://docs.google.com/document/d/1-u4Bf7zSXaW7Na0KpLcdVWtibnu1XfqWKUmZZVYZJwY/edit?usp=docslist_api" target="blank">Scrum Meeting 4/27</a>
+<a href="https://docs.google.com/document/d/1-u4Bf7zSXaW7Na0KpLcdVWtibnu1XfqWKUmZZVYZJwY/edit?usp=docslist_api" target="blank">Scrum Meeting 4/30</a>
 
