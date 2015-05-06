@@ -14,29 +14,3 @@ The main goal for sprint two was...
 <h4>QuickFitness APK </h4>
 <a href="https://github.com/paceuniversity/cs3892015team2/raw/master/QuickFitness.apk" target="blank">Get APK</a><br/>
 
-<table border="1">
-  <tr>
-    <td><h5>#1</h5>
-    <img src=""/>
-   </td></td>
-    <td>  <h5>#2 </h5>
-      <img src=""/></td>
-  </tr>
-  <tr>
-    <td>  <h5>#3</h5>
-      <img src=""/></td>
-    <td>  <h5>#4</h5>
-      <img src=""/></td>
-  </tr>
-  <tr>
-    <td> <h5>#5 </h5>
-     <img src=""/></td>
-    <td><h5>#6 </h5>
-       <img src=""/></td>
-  </tr>
-  <tr>
-     <td><h5>#7</h5>
-     <img src=""/>
-   </td>
-  </tr>
-</table>
