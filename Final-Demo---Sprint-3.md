@@ -5,7 +5,7 @@
 <h3>Demo 3</h3>
 <h4>Summary</h4>
 <p>
-The main goal for sprint two was...
+This is the final update to QuickFitness, have fun using the app...
 </p>
 
 
