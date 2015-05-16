@@ -14,3 +14,5 @@ This is the final update to QuickFitness, have fun using the app...
 <h4>QuickFitness APK </h4>
 <a href="https://github.com/paceuniversity/cs3892015team2/raw/master/QuickFitness.apk" target="blank">Get APK</a><br/>
 
+<h4>Powerpoint Presentation </h4>
+<a href="https://www.dropbox.com/s/35log18qf1bwlwn/QuickFitnessFinal.pptx?dl=0" target="blank">Here is a link to dropbox of the powerpoint presentation</a>
